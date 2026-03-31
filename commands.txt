@@ -1,0 +1,2 @@
+docker pull images_name
+docker images
