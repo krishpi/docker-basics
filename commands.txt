@@ -1,2 +1,28 @@
-docker pull images_name
-docker images
+docker pull images_name //to pull image from dockerhub
+docker images //to show images
+
+//to pull image and start container together -> docker run
+
+//to run image build/create a container of that image 
+docker run image_name
+docker ps //running container show
+docker ps -a //list running and stopped container
+
+//to run container in background mode
+docker run -d image_name
+docker ps //check its running
+
+docker stop image_id/cont_id  //to stop existing cont and image
+docker start image_id/cont_id //to restart existing cnt and image
+
+//version
+docker run mysql 
+docker run mysql:8.0
+docker ps
+
+
+
+
+
+
+
